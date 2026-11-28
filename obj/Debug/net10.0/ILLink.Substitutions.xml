@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="napl">
+    <resource name="FSharpSignatureData.napl" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.napl" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.napl" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.napl" action="remove"></resource>
+    <resource name="FSharpOptimizationData.napl" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.napl" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.napl" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.napl" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.napl" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.napl" action="remove"></resource>
+  </assembly>
+</linker>

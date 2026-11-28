@@ -1,0 +1,25 @@
+# Java and Kotlin compiled files
+*.class
+*.jar
+*.war
+
+# Clojure cache
+.cpcache/
+.m2/
+
+# IDE
+.vscode/
+.idea/
+
+# Build folders
+build/
+out/
+target/
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+Thumbs.db
+.DS_Store
